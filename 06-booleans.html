@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Booleans</title>
+  </head>
+  <body>
+    <script>
+      /*
+        true
+        false
+
+        console.log(3 > 5 - 5);
+
+        console.log(5 === '5.00');
+
+        if (false) {
+          console.log('hello');
+        } else {
+          console.log('else');
+        }
+
+        const age = 15;
+
+        if (age >= 16) {
+          console.log('You can drive');
+        } else if (age >= 14) {
+          console.log('Almost there!');
+        } else {
+          console.log('You can not drive');
+        }
+      */
+
+      /*
+        console.log(true && false);
+        console.log(0.2 >= 0 && 0.2 < 1/3);
+
+        console.log(true || false);
+        console.log(!false);
+      */
+
+      /*
+        
+        if (0) {
+          console.log('truthy');
+        } else {
+          console.log('falsy');
+        }
+
+        const cartQuantity = 5;
+
+        if (cartQuantity) {
+          console.log('cart has products');
+        }
+
+        console.log(!0);
+        console.log('text' / 5);
+
+        let variable1;
+        console.log(variable1);
+      */  
+
+      /* List of Falsy Values:
+        false 0 '' NaN(Not a Number) undefined null
+        Anything else is truthy
+
+        Turnary Operator:
+        true ? 'truthy' : 'falsy'
+
+        Guard operator:
+        if false then do not run the code after the && operator
+
+        Default operator:
+        checks if al least 1 side is truthy, won't continue if the first side is truthy, if the first side is falsy it will check the second side 
+      */
+        
+      const result = 0 ? 'truthy' : 'falsy';
+      console.log(result);
+
+      false && console.log('hello');
+
+      const message = 5 && 'hello';
+      console.log(message);
+
+      const currency = undefined || 'USD';
+      console.log(currency);
+    </script>
+  </body>
+</html>
