@@ -1,0 +1,72 @@
+<!-- scripts/checkout/checkoutHeader.js
+  import {cart} from '../../data/cart.js';
+
+  export function renderCheckoutHeader() {
+    let cartQuantity = 0;
+
+    cart.forEach((cartItem) => {
+      cartQuantity += cartItem.quantity;
+    });
+    
+    const checkoutHeaderHTML = `
+      <div class="header-content">
+        <div class="checkout-header-left-section">
+          <a href="amazon.html">
+            <img class="amazon-logo" src="images/amazon-logo.png">
+            <img class="amazon-mobile-logo" src="images/amazon-mobile-logo.png">
+          </a>
+        </div>
+
+        <div class="checkout-header-middle-section">
+          Checkout (<a class="return-to-home-link"
+            href="amazon.html">${cartQuantity} items</a>)
+        </div>
+
+        <div class="checkout-header-right-section">
+          <img src="images/icons/checkout-lock-icon.png">
+        </div>
+      </div>
+    `;
+
+    document.querySelector('.js-checkout-header')
+      .innerHTML = checkoutHeaderHTML;
+  }
+-->
+
+<!-- scripts/checkout.js
+  import {renderCheckoutHeader} from './checkout/checkoutHeader.js';
+  import {renderOrderSummary} from './checkout/orderSummary.js';
+  import {renderPaymentSummary} from './checkout/paymentSummary.js';
+
+  renderCheckoutHeader();
+  renderOrderSummary();
+  renderPaymentSummary();
+-->
+
+<!-- checkout.html
+  <link rel="stylesheet" href="styles/pages/checkout/checkout.css">
+  </head>
+  <body>
+    <div class="checkout-header">
+      <div class="header-content">
+        <div class="checkout-header-left-section">
+          <a href="amazon.html">
+            <img class="amazon-logo" src="images/amazon-logo.png">
+            <img class="amazon-mobile-logo" src="images/amazon-mobile-logo.png">
+          </a>
+        </div>
+
+        <div class="checkout-header-middle-section">
+          Checkout (<a class="return-to-home-link"
+            href="amazon.html">3 items</a>)
+        </div>
+
+        <div class="checkout-header-right-section">
+          <img src="images/icons/checkout-lock-icon.png">
+        </div>
+      </div>
+    <div class="checkout-header js-checkout-header">
+    </div>
+
+    <div class="main">
+-->
